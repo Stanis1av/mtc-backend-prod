@@ -1,2 +1,2 @@
-# mtc-backend-prod
-This is repo for python code. Lorem ipsum dolor.
+# This is a prod python code repository for backend developers.
+The infra was last modified by: Stanislav Krasavin
